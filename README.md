@@ -30,6 +30,8 @@ and `greedy`.
 Without chess training, the 270M models score nothing: the instruct model prompted with the board, and the base and
 instruct models continuing a PGN record, scored 0 of 1,700 points in every run except one draw.
 
+All games, scores per level and move-quality statistics of these runs are in [results/](results/README.md).
+
 Training on chess alone destroys the model's language ability; mixing in web text keeps most of it at a cost of about
 200 Elo. See [gemma3_270m_mix/](gemma3_270m_mix/README.md).
 
@@ -44,6 +46,7 @@ Training on chess alone destroys the model's language ability; mixing in web tex
 | [gemma3_270m_mix/](gemma3_270m_mix/README.md) | Keeping language: web text and KL penalty |
 | [gemma4_e1/](gemma4_e1/README.md) | Gemma 4 E2B trained like e1 |
 | [nl_eval/](nl_eval/) | Language benchmarks |
+| [results/](results/README.md) | All benchmark games (PGN), Elo summaries and move-quality statistics |
 | [DATA.md](DATA.md) | Exact versions and licences of all external data, models and code |
 
 ## Setup

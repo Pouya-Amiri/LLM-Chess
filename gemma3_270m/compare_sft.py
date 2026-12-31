@@ -13,7 +13,7 @@ positions  one model on the same held-out positions (data/gemma3_270m/e5_fen_act
            Regret = win probability of the best move - of the chosen move (ChessBench values, 0..1).
 games      the benchmark games (logs/g3_270m/error_analysis/<run>/moves.jsonl.gz + bench records): where the points
            go (reached a won position or not, how it ended), paired by (level, opening case) with e1.
-report     tables (results/g3_270m_sft_*.md) and one JSON with everything.
+report     tables (logs/g3_270m/compare_sft/report/g3_270m_sft_*.md) and one JSON with everything.
 
     python gemma3_270m/compare_sft.py positions --model e2 --out-dir DIR      (compare_sft.slurm array)
     python gemma3_270m/compare_sft.py report --out-dir DIR                     (games + tables)
@@ -312,8 +312,8 @@ def pct(x):
 
 
 def report(args):
-    tab = ROOT / "results"
-    tab.mkdir(exist_ok=True)
+    tab = ROOT / "logs/g3_270m/compare_sft/report"
+    tab.mkdir(parents=True, exist_ok=True)
     recs = {}
     for m in MODELS:
         files = sorted(args.out_dir.glob(f"positions_{m}.jsonl")) + sorted(args.out_dir.glob(f"positions_{m}.shard*.jsonl"))
@@ -500,7 +500,7 @@ def report(args):
                      "; ".join(f"{k}: {p:.1f}" for k, p in v["points_gained_vs_e1_by_reason"].items())])
     md(tab / "g3_270m_sft_games_paired.md",
        ["Model, decoding", "Paired games", "e1 points", "Its points", "Points it lost against e1, by how", "Points it won back, by how e1 failed"], rows)
-    dest = ROOT / "results/sft_compare"
+    dest = tab
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "summary.json").write_text(json.dumps(out, indent=1, default=float) + "\n")
     for m in models:

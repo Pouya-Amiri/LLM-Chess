@@ -12,7 +12,6 @@ __pycache__/
 /train_sharded/
 /puzzles.csv
 /eco_openings.pgn
-/results/
 /weights/
 data/
 buckets/

@@ -1,0 +1,258 @@
+{
+  "version": "gemma3-270m-error-analysis-v1",
+  "run": "e1_fen_move_legalnodraw_21319492",
+  "experiment": "e1_fen_move",
+  "decoding": "legalnodraw",
+  "model_dir": "ckpt/gemma3-270m/e1_fen_move",
+  "games": 1700,
+  "nodes": 200000,
+  "stockfish_sha256": "30301bc2f07642b261de4140f68a6d01abc4c04eb23755c7be555bd56057ba18",
+  "opening_suite_sha256": "98fa0393298e8a2d03a7567ffd69e9182b81faf0c62d54fa0895c515b3fa28b0",
+  "seconds": 1537.5,
+  "overall": {
+    "moves": 83583,
+    "acpl": 31.27320148834093,
+    "mean_win_loss": 1.776899077985568,
+    "accuracy": 93.99761458944894,
+    "inaccuracies_per_100": 2.450259023964203,
+    "mistakes_per_100": 0.849455032721965,
+    "blunders_per_100": 0.8075804888553892,
+    "missed_mates": 319,
+    "allowed_mates": 1509
+  },
+  "by_phase": {
+    "opening": {
+      "moves": 10200,
+      "acpl": 17.036176470588234,
+      "mean_win_loss": 1.4694362322576806,
+      "accuracy": 94.45027064625782,
+      "inaccuracies_per_100": 1.6568627450980393,
+      "mistakes_per_100": 0.5,
+      "blunders_per_100": 0.27450980392156865,
+      "missed_mates": 0,
+      "allowed_mates": 1
+    },
+    "middlegame": {
+      "moves": 29580,
+      "acpl": 49.312711291413116,
+      "mean_win_loss": 3.08008028382449,
+      "accuracy": 89.79442433737954,
+      "inaccuracies_per_100": 4.898580121703854,
+      "mistakes_per_100": 1.686950642325896,
+      "blunders_per_100": 1.4164976335361732,
+      "missed_mates": 134,
+      "allowed_mates": 407
+    },
+    "endgame": {
+      "moves": 43803,
+      "acpl": 22.406433349313975,
+      "mean_win_loss": 0.96846177820497,
+      "accuracy": 96.73060721265674,
+      "inaccuracies_per_100": 0.9816679222884277,
+      "mistakes_per_100": 0.36527178503755453,
+      "blunders_per_100": 0.5205122936785151,
+      "missed_mates": 185,
+      "allowed_mates": 1101
+    }
+  },
+  "by_level": {
+    "1320": {
+      "moves": 5900,
+      "acpl": 22.465762711864407,
+      "mean_win_loss": 1.3232088955792594,
+      "accuracy": 95.97304330888129,
+      "inaccuracies_per_100": 1.6779661016949152,
+      "mistakes_per_100": 0.576271186440678,
+      "blunders_per_100": 0.9152542372881356,
+      "missed_mates": 51,
+      "allowed_mates": 28
+    },
+    "1440": {
+      "moves": 4757,
+      "acpl": 30.512718099642633,
+      "mean_win_loss": 1.5978045670707508,
+      "accuracy": 94.8743491911873,
+      "inaccuracies_per_100": 1.9129703594702543,
+      "mistakes_per_100": 0.8408660920748371,
+      "blunders_per_100": 0.8829093966785789,
+      "missed_mates": 53,
+      "allowed_mates": 100
+    },
+    "1560": {
+      "moves": 5378,
+      "acpl": 32.50706582372629,
+      "mean_win_loss": 1.8264274363975141,
+      "accuracy": 94.45345781901094,
+      "inaccuracies_per_100": 2.3056898475269616,
+      "mistakes_per_100": 0.6507995537374489,
+      "blunders_per_100": 1.2272220156191893,
+      "missed_mates": 65,
+      "allowed_mates": 67
+    },
+    "1680": {
+      "moves": 6326,
+      "acpl": 30.337179892507113,
+      "mean_win_loss": 1.679257926750452,
+      "accuracy": 94.61036974595899,
+      "inaccuracies_per_100": 2.0866266202971864,
+      "mistakes_per_100": 0.8220044261776794,
+      "blunders_per_100": 1.059121087575087,
+      "missed_mates": 42,
+      "allowed_mates": 85
+    },
+    "1800": {
+      "moves": 5605,
+      "acpl": 33.27582515611061,
+      "mean_win_loss": 1.940365700736311,
+      "accuracy": 93.68145093662785,
+      "inaccuracies_per_100": 2.943800178412132,
+      "mistakes_per_100": 1.0704727921498662,
+      "blunders_per_100": 1.1239964317573594,
+      "missed_mates": 32,
+      "allowed_mates": 85
+    },
+    "1920": {
+      "moves": 5244,
+      "acpl": 32.70881006864989,
+      "mean_win_loss": 1.8972912434526972,
+      "accuracy": 93.83280635766899,
+      "inaccuracies_per_100": 2.402745995423341,
+      "mistakes_per_100": 0.7627765064836003,
+      "blunders_per_100": 1.1441647597254005,
+      "missed_mates": 21,
+      "allowed_mates": 84
+    },
+    "2040": {
+      "moves": 6105,
+      "acpl": 32.96871416871417,
+      "mean_win_loss": 1.9090120752627453,
+      "accuracy": 93.69272794875053,
+      "inaccuracies_per_100": 2.48976248976249,
+      "mistakes_per_100": 0.8845208845208845,
+      "blunders_per_100": 1.0647010647010646,
+      "missed_mates": 18,
+      "allowed_mates": 107
+    },
+    "2160": {
+      "moves": 5372,
+      "acpl": 32.66288160833954,
+      "mean_win_loss": 1.9385799987963546,
+      "accuracy": 93.49478244138051,
+      "inaccuracies_per_100": 2.7736411020104246,
+      "mistakes_per_100": 0.9307520476545048,
+      "blunders_per_100": 0.9865971705137752,
+      "missed_mates": 19,
+      "allowed_mates": 81
+    },
+    "2280": {
+      "moves": 5094,
+      "acpl": 34.29230467216333,
+      "mean_win_loss": 2.020023319108274,
+      "accuracy": 92.93994088993513,
+      "inaccuracies_per_100": 3.0035335689045937,
+      "mistakes_per_100": 1.0011778563015312,
+      "blunders_per_100": 0.6674519042010209,
+      "missed_mates": 10,
+      "allowed_mates": 93
+    },
+    "2400": {
+      "moves": 4847,
+      "acpl": 34.02723334021044,
+      "mean_win_loss": 1.979030475741599,
+      "accuracy": 93.14265535100202,
+      "inaccuracies_per_100": 3.1772230245512687,
+      "mistakes_per_100": 1.1347225087683104,
+      "blunders_per_100": 0.6395708685785022,
+      "missed_mates": 4,
+      "allowed_mates": 98
+    },
+    "2520": {
+      "moves": 4893,
+      "acpl": 31.764970365828734,
+      "mean_win_loss": 1.8456072902879797,
+      "accuracy": 93.52031118599622,
+      "inaccuracies_per_100": 2.5137952176578784,
+      "mistakes_per_100": 1.0218679746576742,
+      "blunders_per_100": 0.5313713468219906,
+      "missed_mates": 4,
+      "allowed_mates": 96
+    },
+    "2640": {
+      "moves": 5087,
+      "acpl": 29.50461961863574,
+      "mean_win_loss": 1.6900519436503019,
+      "accuracy": 93.99447991404234,
+      "inaccuracies_per_100": 2.4769019068213094,
+      "mistakes_per_100": 0.7666601140161196,
+      "blunders_per_100": 0.5700805976017299,
+      "missed_mates": 0,
+      "allowed_mates": 100
+    },
+    "2760": {
+      "moves": 3978,
+      "acpl": 34.21820010055304,
+      "mean_win_loss": 1.9605443079859564,
+      "accuracy": 93.07601663328118,
+      "inaccuracies_per_100": 2.6395173453996983,
+      "mistakes_per_100": 1.0809451985922574,
+      "blunders_per_100": 0.6787330316742082,
+      "missed_mates": 0,
+      "allowed_mates": 99
+    },
+    "2880": {
+      "moves": 3942,
+      "acpl": 31.27625570776256,
+      "mean_win_loss": 1.731992938845181,
+      "accuracy": 93.71756324847524,
+      "inaccuracies_per_100": 2.1055301877219685,
+      "mistakes_per_100": 0.8625063419583967,
+      "blunders_per_100": 0.45662100456621,
+      "missed_mates": 0,
+      "allowed_mates": 85
+    },
+    "3000": {
+      "moves": 4033,
+      "acpl": 29.04810314902058,
+      "mean_win_loss": 1.5823383179942443,
+      "accuracy": 94.19780541650428,
+      "inaccuracies_per_100": 2.5291346392263825,
+      "mistakes_per_100": 0.6446813786263328,
+      "blunders_per_100": 0.3223406893131664,
+      "missed_mates": 0,
+      "allowed_mates": 101
+    },
+    "3120": {
+      "moves": 3715,
+      "acpl": 29.28829071332436,
+      "mean_win_loss": 1.576404383928845,
+      "accuracy": 94.15739505291621,
+      "inaccuracies_per_100": 2.3149394347240917,
+      "mistakes_per_100": 0.6998654104979811,
+      "blunders_per_100": 0.2691790040376851,
+      "missed_mates": 0,
+      "allowed_mates": 97
+    },
+    "3190": {
+      "moves": 3307,
+      "acpl": 31.50922286059873,
+      "mean_win_loss": 1.6319790035902224,
+      "accuracy": 94.08764266728828,
+      "inaccuracies_per_100": 2.3586332022981553,
+      "mistakes_per_100": 0.6350166313879649,
+      "blunders_per_100": 0.5140610825521621,
+      "missed_mates": 0,
+      "allowed_mates": 103
+    }
+  },
+  "conversion_from_win90": {
+    "games": 443,
+    "won": 287,
+    "drawn": 90,
+    "lost": 66
+  },
+  "first_blunder_fullmove": {
+    "games_with_blunder": 583,
+    "games": 1700,
+    "median": 21
+  }
+}
