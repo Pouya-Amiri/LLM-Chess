@@ -14,8 +14,8 @@ Language benchmarks are 0-shot (`nl_eval/`). Perplexity is on 2,000 held-out Fin
 
 | | Chance | Gemma 3 270M | e1 (chess only) | Text mix |
 |---|---:|---:|---:|---:|
-| Chess Elo, legal | | — | 1613 | 1402 |
-| Chess Elo, legal + draw avoidance | | — | 1676 | 1474 |
+| Chess Elo, move scoring | | — | 1613 | 1402 |
+| Chess Elo, move scoring + draw avoidance | | — | 1676 | 1474 |
 | HellaSwag | 25% | 41.4% | 26.2% | 40.5% |
 | PIQA | 50% | 68.8% | 51.5% | 66.9% |
 | ARC-Easy | 25% | 57.1% | 25.1% | 53.3% |

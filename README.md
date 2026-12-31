@@ -10,10 +10,11 @@ Trained weights: [PouyaAmiri/gemma-chess](https://huggingface.co/PouyaAmiri/gemm
 ## Results
 
 Joint Elo against Stockfish `UCI_Elo` 1320–3190 (17 levels × 100 games, 120 s + 1 s), with bootstrap 95% intervals.
-*Legal* plays the best-scored legal move. *Draw avoidance* also avoids drawing moves when ahead in material. *Greedy* is free
-text generation.
+*Move scoring* scores every legal move with the model and plays the best one. *Draw avoidance* also avoids drawing
+moves when ahead in material. *Greedy* is free text generation. In the scripts these are `DECODING=legal`, `legalnodraw`
+and `greedy`.
 
-| Model | What it predicts | Legal | Legal + draw avoidance | Greedy |
+| Model | What it predicts | Move scoring | Move scoring + draw avoidance | Greedy |
 |---|---|---:|---:|---:|
 | 270M e1 | FEN → move, Gemma tokenizer | 1613 (1587–1640) | 1676 (1644–1709) | 1524 (1499–1552) |
 | 270M e2 | FEN → top moves with values → move | 1573 (1544–1600) | — | 1535 (1507–1560) |

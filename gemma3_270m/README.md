@@ -89,9 +89,9 @@ of chess: a repetition that could merely be claimed does not end a game. The str
 
 | `DECODING` | How a move is chosen |
 |---|---|
-| `legal` | the legal move whose complete text has the highest probability (e5: the highest predicted value) |
-| `legalnodraw` | as `legal`, but when ahead in material it avoids moves that lead to a draw |
-| `greedy` | free generation; an illegal answer is replaced by a random legal move and counted |
+| `legal` | move scoring: the legal move whose complete text has the highest probability (e5: the highest predicted value) |
+| `legalnodraw` | move scoring + draw avoidance: as `legal`, but when ahead in material it avoids moves that lead to a draw |
+| `greedy` | greedy: free generation; an illegal answer is replaced by a random legal move and counted |
 
 ```bash
 sbatch gemma3_270m/bench_selftest_only.slurm                                       # checks of the harness, on e1
