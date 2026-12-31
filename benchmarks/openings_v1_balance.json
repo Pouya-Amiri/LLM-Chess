@@ -1,0 +1,740 @@
+{
+  "score_perspective": "White",
+  "suite_path": "benchmarks/openings_v1.tsv",
+  "suite_sha256": "98fa0393298e8a2d03a7567ffd69e9182b81faf0c62d54fa0895c515b3fa28b0",
+  "stockfish_path": "Stockfish/src/stockfish",
+  "stockfish_sha256": "30301bc2f07642b261de4140f68a6d01abc4c04eb23755c7be555bd56057ba18",
+  "analysis": {
+    "nodes_per_position": 5000000,
+    "threads": 1,
+    "hash_mb": 512,
+    "positions": 40
+  },
+  "counts": {
+    "absolute_score_over_80cp_or_mate": 2,
+    "absolute_score_over_120cp_or_mate": 0,
+    "mate_scores": 0
+  },
+  "results": [
+    {
+      "id": "O01",
+      "name": "Ruy Lopez: Closed",
+      "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+      "score_cp_white": 42,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 48,
+      "nodes": 5000107,
+      "nps": 326356,
+      "wdl_white_per_1000": {
+        "wins": 98,
+        "draws": 898,
+        "losses": 4
+      },
+      "pv_san": "Re1 b5"
+    },
+    {
+      "id": "O02",
+      "name": "Ruy Lopez: Berlin",
+      "fen": "r1bqkb1r/pppp1ppp/2nn4/1B2p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq - 1 6",
+      "score_cp_white": 23,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 30,
+      "seldepth": 45,
+      "nodes": 5000171,
+      "nps": 357870,
+      "wdl_white_per_1000": {
+        "wins": 46,
+        "draws": 946,
+        "losses": 8
+      },
+      "pv_san": "Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8 Rd1+ Ke8 Nc3 Be7"
+    },
+    {
+      "id": "O03",
+      "name": "Italian: Giuoco Pianissimo",
+      "fen": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQ1RK1 w kq - 0 6",
+      "score_cp_white": 30,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 30,
+      "seldepth": 45,
+      "nodes": 5000562,
+      "nps": 314204,
+      "wdl_white_per_1000": {
+        "wins": 65,
+        "draws": 928,
+        "losses": 7
+      },
+      "pv_san": "c3"
+    },
+    {
+      "id": "O04",
+      "name": "Italian: Evans Gambit",
+      "fen": "r1bqk1nr/pppp1ppp/2n5/b3p3/2B1P3/2P2N2/P2P1PPP/RNBQK2R w KQkq - 1 6",
+      "score_cp_white": -24,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 24,
+      "seldepth": 43,
+      "nodes": 5000349,
+      "nps": 332160,
+      "wdl_white_per_1000": {
+        "wins": 8,
+        "draws": 946,
+        "losses": 46
+      },
+      "pv_san": "d4 d6"
+    },
+    {
+      "id": "O05",
+      "name": "Scotch Game",
+      "fen": "r1bqkb1r/p1pp1ppp/2p2n2/8/4P3/8/PPP2PPP/RNBQKB1R w KQkq - 0 6",
+      "score_cp_white": 18,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 38,
+      "nodes": 5000238,
+      "nps": 326663,
+      "wdl_white_per_1000": {
+        "wins": 20,
+        "draws": 976,
+        "losses": 4
+      },
+      "pv_san": "Nc3 d5"
+    },
+    {
+      "id": "O06",
+      "name": "Four Knights: Spanish",
+      "fen": "r1bq1rk1/pppp1ppp/2n2n2/1B2p3/1b2P3/2N2N2/PPPP1PPP/R1BQ1RK1 w - - 8 6",
+      "score_cp_white": 26,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 40,
+      "nodes": 5000546,
+      "nps": 333525,
+      "wdl_white_per_1000": {
+        "wins": 55,
+        "draws": 937,
+        "losses": 8
+      },
+      "pv_san": "d3"
+    },
+    {
+      "id": "O07",
+      "name": "Petrov Defense",
+      "fen": "rnbqkb1r/ppp2ppp/8/3p4/3Pn3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 6",
+      "score_cp_white": 37,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 48,
+      "nodes": 5000084,
+      "nps": 321012,
+      "wdl_white_per_1000": {
+        "wins": 72,
+        "draws": 924,
+        "losses": 4
+      },
+      "pv_san": "Bd3 Bd6"
+    },
+    {
+      "id": "O08",
+      "name": "Vienna Game",
+      "fen": "rnbqkb1r/ppp2ppp/8/3pP3/8/2nP4/PPP3PP/R1BQKBNR w KQkq - 0 6",
+      "score_cp_white": -69,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 44,
+      "nodes": 5000347,
+      "nps": 327076,
+      "wdl_white_per_1000": {
+        "wins": 1,
+        "draws": 798,
+        "losses": 201
+      },
+      "pv_san": "bxc3"
+    },
+    {
+      "id": "O09",
+      "name": "King's Gambit",
+      "fen": "rnbqkb1r/pppp1p1p/5n2/4N3/4PppP/8/PPPP2P1/RNBQKB1R w KQkq - 2 6",
+      "score_cp_white": -89,
+      "mate_white": null,
+      "flag": ">80cp",
+      "depth": 26,
+      "seldepth": 57,
+      "nodes": 5000043,
+      "nps": 324299,
+      "wdl_white_per_1000": {
+        "wins": 1,
+        "draws": 603,
+        "losses": 396
+      },
+      "pv_san": "d4"
+    },
+    {
+      "id": "O10",
+      "name": "Philidor Defense",
+      "fen": "rnbqk2r/ppp1bppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+      "score_cp_white": 64,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 52,
+      "nodes": 5000304,
+      "nps": 327974,
+      "wdl_white_per_1000": {
+        "wins": 191,
+        "draws": 808,
+        "losses": 1
+      },
+      "pv_san": "Bf4 O-O Qd2 Nc6 O-O-O Nxd4 Qxd4 a6 e5 dxe5"
+    },
+    {
+      "id": "O11",
+      "name": "Sicilian: Najdorf",
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "score_cp_white": 41,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 52,
+      "nodes": 5000046,
+      "nps": 305234,
+      "wdl_white_per_1000": {
+        "wins": 84,
+        "draws": 913,
+        "losses": 3
+      },
+      "pv_san": "Be3"
+    },
+    {
+      "id": "O12",
+      "name": "Sicilian: Dragon",
+      "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "score_cp_white": 64,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 49,
+      "nodes": 5000229,
+      "nps": 313749,
+      "wdl_white_per_1000": {
+        "wins": 186,
+        "draws": 813,
+        "losses": 1
+      },
+      "pv_san": "Be3 Nc6 f3 Bg7 Qd2 O-O O-O-O d5 exd5 Nxd5"
+    },
+    {
+      "id": "O13",
+      "name": "Sicilian: Classical",
+      "fen": "r1bqkb1r/pp2pppp/2np1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+      "score_cp_white": 57,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 51,
+      "nodes": 5000131,
+      "nps": 317609,
+      "wdl_white_per_1000": {
+        "wins": 150,
+        "draws": 848,
+        "losses": 2
+      },
+      "pv_san": "Bg5"
+    },
+    {
+      "id": "O14",
+      "name": "Sicilian: Sveshnikov",
+      "fen": "r1bqkb1r/pp1p1ppp/2n2n2/4p3/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "score_cp_white": 35,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 50,
+      "nodes": 5000037,
+      "nps": 337043,
+      "wdl_white_per_1000": {
+        "wins": 66,
+        "draws": 930,
+        "losses": 4
+      },
+      "pv_san": "Ndb5 d6 Nd5 Nxd5 exd5 Nb8 a4 Be7 Be2 O-O"
+    },
+    {
+      "id": "O15",
+      "name": "Sicilian: Accelerated Dragon",
+      "fen": "r1bqk1nr/pp1pppbp/2n3p1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "score_cp_white": 43,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 45,
+      "nodes": 5000095,
+      "nps": 312994,
+      "wdl_white_per_1000": {
+        "wins": 88,
+        "draws": 909,
+        "losses": 3
+      },
+      "pv_san": "Be3 Nf6 Bc4 O-O Bb3 d5 exd5 Na5 Qd2 Nxb3"
+    },
+    {
+      "id": "O16",
+      "name": "Sicilian: Kan",
+      "fen": "rnb1kbnr/1pqp1ppp/p3p3/8/3NP3/3B4/PPP2PPP/RNBQK2R w KQkq - 2 6",
+      "score_cp_white": 48,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 24,
+      "seldepth": 41,
+      "nodes": 5000720,
+      "nps": 297484,
+      "wdl_white_per_1000": {
+        "wins": 110,
+        "draws": 888,
+        "losses": 2
+      },
+      "pv_san": "Qe2 d6 f4 Nd7 Nc3 b5 a3 Nc5 g4 Ne7"
+    },
+    {
+      "id": "O17",
+      "name": "Sicilian: Taimanov",
+      "fen": "r1b1kbnr/ppqp1ppp/2n1p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+      "score_cp_white": 40,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 42,
+      "nodes": 5000265,
+      "nps": 301003,
+      "wdl_white_per_1000": {
+        "wins": 80,
+        "draws": 917,
+        "losses": 3
+      },
+      "pv_san": "Be3 a6"
+    },
+    {
+      "id": "O18",
+      "name": "Sicilian: Alapin",
+      "fen": "r1bqkb1r/pp1ppppp/2n5/3nP3/3p4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 2 6",
+      "score_cp_white": 12,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 42,
+      "nodes": 5000481,
+      "nps": 329412,
+      "wdl_white_per_1000": {
+        "wins": 30,
+        "draws": 958,
+        "losses": 12
+      },
+      "pv_san": "cxd4 d6"
+    },
+    {
+      "id": "O19",
+      "name": "Sicilian: Closed",
+      "fen": "r1bqk1nr/pp2ppbp/2np2p1/2p5/4P3/2NP2P1/PPP2PBP/R1BQK1NR w KQkq - 0 6",
+      "score_cp_white": 2,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 29,
+      "seldepth": 40,
+      "nodes": 5000496,
+      "nps": 322259,
+      "wdl_white_per_1000": {
+        "wins": 22,
+        "draws": 958,
+        "losses": 20
+      },
+      "pv_san": "Nge2 e6 Be3 Nd4 Bd2 Ne7 Nxd4 cxd4 Ne2 O-O"
+    },
+    {
+      "id": "O20",
+      "name": "French: Classical",
+      "fen": "rnbqkb1r/pp1n1ppp/4p3/2ppP3/3P1P2/2N5/PPP3PP/R1BQKBNR w KQkq - 0 6",
+      "score_cp_white": 49,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 49,
+      "nodes": 5000562,
+      "nps": 302935,
+      "wdl_white_per_1000": {
+        "wins": 125,
+        "draws": 872,
+        "losses": 3
+      },
+      "pv_san": "Nf3 Nc6"
+    },
+    {
+      "id": "O21",
+      "name": "French: Winawer",
+      "fen": "rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1b5/1PP2PPP/R1BQKBNR w KQkq - 0 6",
+      "score_cp_white": 74,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 45,
+      "nodes": 5000169,
+      "nps": 317894,
+      "wdl_white_per_1000": {
+        "wins": 252,
+        "draws": 747,
+        "losses": 1
+      },
+      "pv_san": "bxc3"
+    },
+    {
+      "id": "O22",
+      "name": "French: Tarrasch",
+      "fen": "rnbqkb1r/pp1n1ppp/4p3/2ppP3/3P4/3B4/PPPN1PPP/R1BQK1NR w KQkq - 0 6",
+      "score_cp_white": 55,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 29,
+      "seldepth": 38,
+      "nodes": 5000433,
+      "nps": 310104,
+      "wdl_white_per_1000": {
+        "wins": 151,
+        "draws": 846,
+        "losses": 3
+      },
+      "pv_san": "c3"
+    },
+    {
+      "id": "O23",
+      "name": "Caro-Kann: Classical",
+      "fen": "rn1qkbnr/pp2pppp/2p3b1/8/3P4/6N1/PPP2PPP/R1BQKBNR w KQkq - 3 6",
+      "score_cp_white": 34,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 45,
+      "nodes": 5000088,
+      "nps": 320313,
+      "wdl_white_per_1000": {
+        "wins": 65,
+        "draws": 931,
+        "losses": 4
+      },
+      "pv_san": "Nf3 Nd7"
+    },
+    {
+      "id": "O24",
+      "name": "Caro-Kann: Advance",
+      "fen": "rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQK2R w KQkq - 0 6",
+      "score_cp_white": 56,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 24,
+      "seldepth": 38,
+      "nodes": 5000104,
+      "nps": 334567,
+      "wdl_white_per_1000": {
+        "wins": 157,
+        "draws": 841,
+        "losses": 2
+      },
+      "pv_san": "Be3"
+    },
+    {
+      "id": "O25",
+      "name": "Pirc Defense",
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PPP2/2N2N2/PPP3PP/R1BQKB1R w KQ - 3 6",
+      "score_cp_white": 72,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 54,
+      "nodes": 5000304,
+      "nps": 306447,
+      "wdl_white_per_1000": {
+        "wins": 256,
+        "draws": 743,
+        "losses": 1
+      },
+      "pv_san": "Bd3 Nc6 h3 Nb4 Be2 c5 d5 e6 a3 Na6"
+    },
+    {
+      "id": "O26",
+      "name": "Modern Defense",
+      "fen": "rnbqk1nr/2p1ppbp/p2p2p1/1p6/3PPP2/2N2N2/PPP3PP/R1BQKB1R w KQkq - 0 6",
+      "score_cp_white": 77,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 58,
+      "nodes": 5000469,
+      "nps": 310222,
+      "wdl_white_per_1000": {
+        "wins": 290,
+        "draws": 709,
+        "losses": 1
+      },
+      "pv_san": "Bd3 Nd7"
+    },
+    {
+      "id": "O27",
+      "name": "Scandinavian Defense",
+      "fen": "rnbqkb1r/pp2pppp/2p2n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "score_cp_white": 90,
+      "mate_white": null,
+      "flag": ">80cp",
+      "depth": 28,
+      "seldepth": 49,
+      "nodes": 5000143,
+      "nps": 318947,
+      "wdl_white_per_1000": {
+        "wins": 404,
+        "draws": 596,
+        "losses": 0
+      },
+      "pv_san": "Bc4"
+    },
+    {
+      "id": "O28",
+      "name": "Alekhine Defense",
+      "fen": "rnbqkb1r/pp2pppp/2p5/3nN3/3P4/8/PPP2PPP/RNBQKB1R w KQkq - 0 6",
+      "score_cp_white": 56,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 24,
+      "seldepth": 39,
+      "nodes": 5000098,
+      "nps": 305368,
+      "wdl_white_per_1000": {
+        "wins": 142,
+        "draws": 856,
+        "losses": 2
+      },
+      "pv_san": "Be2 Bf5"
+    },
+    {
+      "id": "O29",
+      "name": "Queen's Gambit Declined",
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ - 1 6",
+      "score_cp_white": 20,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 29,
+      "seldepth": 47,
+      "nodes": 5000002,
+      "nps": 328882,
+      "wdl_white_per_1000": {
+        "wins": 44,
+        "draws": 946,
+        "losses": 10
+      },
+      "pv_san": "Nf3 h6"
+    },
+    {
+      "id": "O30",
+      "name": "Queen's Gambit Accepted",
+      "fen": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq - 0 6",
+      "score_cp_white": 28,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 48,
+      "nodes": 5000111,
+      "nps": 312858,
+      "wdl_white_per_1000": {
+        "wins": 51,
+        "draws": 944,
+        "losses": 5
+      },
+      "pv_san": "O-O a6 Nbd2 cxd4 Nxd4 Bc5 b3 Bxd4 exd4 O-O"
+    },
+    {
+      "id": "O31",
+      "name": "Slav Defense",
+      "fen": "rn1qkb1r/pp2pppp/2p2n2/5b2/P1pP4/2N2N2/1P2PPPP/R1BQKB1R w KQkq - 1 6",
+      "score_cp_white": 44,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 49,
+      "nodes": 5000476,
+      "nps": 330894,
+      "wdl_white_per_1000": {
+        "wins": 100,
+        "draws": 897,
+        "losses": 3
+      },
+      "pv_san": "Ne5 Nbd7 Nxc4 Nb6 Ne5 a5 h4 h6 f3 Bh7"
+    },
+    {
+      "id": "O32",
+      "name": "Semi-Slav Defense",
+      "fen": "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 1 6",
+      "score_cp_white": 26,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 51,
+      "nodes": 5000368,
+      "nps": 320351,
+      "wdl_white_per_1000": {
+        "wins": 56,
+        "draws": 936,
+        "losses": 8
+      },
+      "pv_san": "Qc2 Bd6 Bd3 O-O O-O e5 cxd5 cxd5 e4 dxe4"
+    },
+    {
+      "id": "O33",
+      "name": "Nimzo-Indian Defense",
+      "fen": "rnbq1rk1/ppp2ppp/4pn2/3p4/1bPP4/2NBP3/PP3PPP/R1BQK1NR w KQ - 0 6",
+      "score_cp_white": 18,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 34,
+      "nodes": 5000262,
+      "nps": 318427,
+      "wdl_white_per_1000": {
+        "wins": 42,
+        "draws": 947,
+        "losses": 11
+      },
+      "pv_san": "Nf3 b6"
+    },
+    {
+      "id": "O34",
+      "name": "King's Indian Defense",
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQ - 2 6",
+      "score_cp_white": 67,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 42,
+      "nodes": 5000727,
+      "nps": 311766,
+      "wdl_white_per_1000": {
+        "wins": 221,
+        "draws": 777,
+        "losses": 2
+      },
+      "pv_san": "Be2"
+    },
+    {
+      "id": "O35",
+      "name": "Gruenfeld Defense",
+      "fen": "rnbqkb1r/ppp1pp1p/6p1/8/3PP3/2n5/PP3PPP/R1BQKBNR w KQkq - 0 6",
+      "score_cp_white": 35,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 27,
+      "seldepth": 42,
+      "nodes": 5000200,
+      "nps": 336012,
+      "wdl_white_per_1000": {
+        "wins": 55,
+        "draws": 942,
+        "losses": 3
+      },
+      "pv_san": "bxc3"
+    },
+    {
+      "id": "O36",
+      "name": "Queen's Indian Defense",
+      "fen": "rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 3 6",
+      "score_cp_white": 35,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 25,
+      "seldepth": 39,
+      "nodes": 5000283,
+      "nps": 322703,
+      "wdl_white_per_1000": {
+        "wins": 75,
+        "draws": 919,
+        "losses": 6
+      },
+      "pv_san": "O-O"
+    },
+    {
+      "id": "O37",
+      "name": "Catalan Opening",
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/5NP1/PP2PPBP/RNBQK2R w KQ - 4 6",
+      "score_cp_white": 26,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 29,
+      "seldepth": 49,
+      "nodes": 5000039,
+      "nps": 320762,
+      "wdl_white_per_1000": {
+        "wins": 56,
+        "draws": 936,
+        "losses": 8
+      },
+      "pv_san": "O-O dxc4 Qc2 a6 a4 Bd7 Qxc4 Bc6 Bf4 Bd6"
+    },
+    {
+      "id": "O38",
+      "name": "English: Symmetrical",
+      "fen": "r1bqk1nr/pp1p1pbp/2n1p1p1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 0 6",
+      "score_cp_white": 13,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 40,
+      "nodes": 5000324,
+      "nps": 330228,
+      "wdl_white_per_1000": {
+        "wins": 35,
+        "draws": 952,
+        "losses": 13
+      },
+      "pv_san": "d4 cxd4"
+    },
+    {
+      "id": "O39",
+      "name": "English: Reversed Sicilian",
+      "fen": "rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 2 6",
+      "score_cp_white": 21,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 28,
+      "seldepth": 42,
+      "nodes": 5000110,
+      "nps": 308401,
+      "wdl_white_per_1000": {
+        "wins": 39,
+        "draws": 954,
+        "losses": 7
+      },
+      "pv_san": "Nf3"
+    },
+    {
+      "id": "O40",
+      "name": "Reti Opening",
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p4/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w - - 1 6",
+      "score_cp_white": 12,
+      "mate_white": null,
+      "flag": "OK",
+      "depth": 26,
+      "seldepth": 40,
+      "nodes": 5000285,
+      "nps": 316333,
+      "wdl_white_per_1000": {
+        "wins": 33,
+        "draws": 954,
+        "losses": 13
+      },
+      "pv_san": "Nbd2"
+    }
+  ]
+}

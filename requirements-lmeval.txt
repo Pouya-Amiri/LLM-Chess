@@ -1,0 +1,3 @@
+# Language benchmarks (nl_eval/). Separate venv created with --system-site-packages on top of
+# the main environment, so torch/transformers are shared.
+lm_eval==0.4.13

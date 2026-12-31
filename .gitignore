@@ -1,0 +1,32 @@
+# Environments
+chess_env*/
+lmeval_env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data, models, outputs
+/train/
+/test/
+/train_sharded/
+/puzzles.csv
+/eco_openings.pgn
+/results/
+/weights/
+data/
+buckets/
+models/
+ckpt/
+logs/
+tmp/
+
+# External code and data (cloned or downloaded, see DATA.md)
+searchless_chess/
+Stockfish/
+syzygy*/
+
+# Slurm and misc
+slurm-*.out
+*.lock
+.env
